@@ -1,0 +1,2439 @@
+{
+  "version": "2.0.0",
+  "exportedAt": "2026-05-03T22:36:42.042Z",
+  "config": {
+    "language": "en-US",
+    "addonName": "",
+    "includeAdult": false,
+    "blurThumbs": true,
+    "showPrefix": false,
+    "showMetaProviderAttribution": false,
+    "castCount": 10,
+    "displayAgeRating": false,
+    "showDisabledCatalogs": false,
+    "sfw": false,
+    "hideUnreleasedDigital": false,
+    "hideUnreleasedDigitalSearch": false,
+    "hideWatchedTrakt": false,
+    "hideWatchedAnilist": false,
+    "hideWatchedMdblist": false,
+    "providers": {
+      "movie": "tmdb",
+      "series": "tvdb",
+      "anime": "mal",
+      "anime_id_provider": "imdb",
+      "forceAnimeForDetectedImdb": false
+    },
+    "artProviders": {
+      "movie": {
+        "poster": "meta",
+        "background": "meta",
+        "logo": "meta"
+      },
+      "series": {
+        "poster": "meta",
+        "background": "meta",
+        "logo": "meta"
+      },
+      "anime": {
+        "poster": "meta",
+        "background": "imdb",
+        "logo": "imdb"
+      },
+      "englishArtOnly": false
+    },
+    "tvdbSeasonType": "default",
+    "mal": {
+      "skipFiller": false,
+      "skipRecap": false,
+      "allowEpisodeMarking": false,
+      "useImdbIdForCatalogAndSearch": false
+    },
+    "tmdb": {
+      "scrapeImdb": true,
+      "forceLatinCastNames": false
+    },
+    "apiKeys": {
+      "gemini": "",
+      "tmdb": "",
+      "tvdb": "",
+      "fanart": "",
+      "rpdb": "",
+      "topPoster": "",
+      "mdblist": "",
+      "openrouter": "",
+      "traktTokenId": "",
+      "simklTokenId": "",
+      "anilistTokenId": "",
+      "customDescriptionBlurb": ""
+    },
+    "posterRatingProvider": "rpdb",
+    "usePosterProxy": true,
+    "mdblistWatchTracking": true,
+    "anilistWatchTracking": true,
+    "simklWatchTracking": true,
+    "traktWatchTracking": true,
+    "enableRatingPostersForLibrary": true,
+    "showRateMeButton": false,
+    "ageRating": "None",
+    "searchEnabled": true,
+    "sessionId": "",
+    "catalogSetupComplete": true,
+    "timezone": "America/Chicago",
+    "catalogs": [
+      {
+        "id": "mdblist.86752",
+        "name": "Latest Netflix Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-netflix-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86751",
+        "name": "Latest Netflix Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-netflix-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86755",
+        "name": "Latest Amazon Prime Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-amazon-prime-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86753",
+        "name": "Latest Amazon Prime Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-amazon-prime-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86757",
+        "name": "Latest Apple TV+ Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 62,
+          "url": "https://mdblist.com/lists/snoak/latest-apple-tv-plus-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86756",
+        "name": "Latest Apple TV+ Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 150,
+          "url": "https://mdblist.com/lists/snoak/latest-apple-tv-plus-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86759",
+        "name": "Latest Disney+ Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-disney-plus-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86758",
+        "name": "Latest Disney+ Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-disney-plus-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86762",
+        "name": "Latest Paramount+ Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 138,
+          "url": "https://mdblist.com/lists/snoak/latest-paramount-plus-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86761",
+        "name": "Latest Paramount+ Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-paramount-plus-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.89647",
+        "name": "Latest HBO Max Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-max-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.89649",
+        "name": "Latest HBO Max Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-max-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.127955",
+        "name": "Latest Hulu Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-hulu-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.127954",
+        "name": "Latest Hulu Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/latest-hulu-series",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86628",
+        "name": "Top Netflix Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 52,
+          "url": "https://mdblist.com/lists/snoak/netflix-top-10-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86620",
+        "name": "Top Netflix Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 44,
+          "url": "https://mdblist.com/lists/snoak/netflix-top-10-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86623",
+        "name": "Top Amazon Prime Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 55,
+          "url": "https://mdblist.com/lists/snoak/amazon-prime-top-10-shows",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86624",
+        "name": "Top Amazon Prime Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 41,
+          "url": "https://mdblist.com/lists/snoak/amazon-prime-top-10-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86626",
+        "name": "Top Apple TV+ Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 45,
+          "url": "https://mdblist.com/lists/snoak/apple-tv-top-10-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86625",
+        "name": "Top Apple TV+ Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 39,
+          "url": "https://mdblist.com/lists/snoak/apple-tv-top-10-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86945",
+        "name": "Top Disney+ Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 62,
+          "url": "https://mdblist.com/lists/snoak/disney-plus-top-10-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.86946",
+        "name": "Top Disney+ Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 36,
+          "url": "https://mdblist.com/lists/snoak/disney-plus-top-10-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.89366",
+        "name": "Top Paramount+ Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 65,
+          "url": "https://mdblist.com/lists/snoak/paramount-plus-top-10-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.89374",
+        "name": "Top Paramount+ Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 30,
+          "url": "https://mdblist.com/lists/snoak/paramount-plus-top-10-tv-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.127956",
+        "name": "Top Hulu Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 25,
+          "url": "https://mdblist.com/lists/snoak/top-hulu-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.127957",
+        "name": "Top Hulu Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 16,
+          "url": "https://mdblist.com/lists/snoak/top-tv-shows-hulu",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.48305",
+        "name": "[Streaming] MGM+ Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 2783,
+          "url": "https://mdblist.com/lists/dsertpnoy/mgm-movies",
+          "mediatype": "movie",
+          "author": "dsertpnoy"
+        },
+        "showInHome": false,
+        "displayType": "movie",
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.48306",
+        "name": "[Streaming] MGM+ Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 70,
+          "url": "https://mdblist.com/lists/dsertpnoy/mgm-shows",
+          "mediatype": "show",
+          "author": "dsertpnoy"
+        },
+        "showInHome": false,
+        "displayType": "series",
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.162058",
+        "name": "Today's Most Popular Movies On Rotten Tomatoes",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 100,
+          "url": "https://mdblist.com/lists/snoak/most-popular-movies-on-rotten-tomatoes",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.162055",
+        "name": "Today's Most Popular Shows On Rotten Tomatoes",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 100,
+          "url": "https://mdblist.com/lists/snoak/most-popular-shows-on-rotten-tomatoes",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.89200",
+        "name": "Most Popular Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 73,
+          "url": "https://mdblist.com/lists/snoak/most-popular-movies-daily-top-100",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.89201",
+        "name": "Most Popular Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 99,
+          "url": "https://mdblist.com/lists/snoak/most-popular-tv-shows-daily-top-100",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91211",
+        "name": "Popular Action Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/action-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91213",
+        "name": "Popular Action Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/action-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.116037",
+        "name": "Popular Animated Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/popular-animated-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.116038",
+        "name": "Popular Animated Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/popular-animated-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.121922",
+        "name": "Popular Animation/Anime Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/animationanime-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.121921",
+        "name": "Popular Animation/Anime Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/animationanime-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91223",
+        "name": "Popular Comedy Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/comedy-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91224",
+        "name": "Popular Comedy Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/comedy-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.128051",
+        "name": "Popular Documentary Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/popular-documentary-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.128052",
+        "name": "Popular Documentary Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/popular-documentary-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91296",
+        "name": "Popular Drama Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/drama-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91297",
+        "name": "Popular Drama Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/drama-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91215",
+        "name": "Popular Horror Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/horror-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91217",
+        "name": "Popular Horror Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 458,
+          "url": "https://mdblist.com/lists/snoak/horror-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.128054",
+        "name": "Popular Reality Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/top-reality-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.128262",
+        "name": "Popular Romance Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/popular-romance-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.128265",
+        "name": "Popular Romance Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/popular-romance-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91220",
+        "name": "Popular Sci-Fi Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/science-fiction-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91221",
+        "name": "Popular Sci-Fi Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/science-fiction-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91893",
+        "name": "Popular Thriller Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/thriller-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91894",
+        "name": "Popular Thriller Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 500,
+          "url": "https://mdblist.com/lists/snoak/thriller-shows",
+          "mediatype": "show",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.144321",
+        "name": "Popular 1960s Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 117,
+          "url": "https://mdblist.com/lists/snoak/popular-1960s-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.127962",
+        "name": "Popular 1970s Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 160,
+          "url": "https://mdblist.com/lists/snoak/popular-1970s-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91301",
+        "name": "Popular 1980s Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 221,
+          "url": "https://mdblist.com/lists/snoak/top-1980s-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91300",
+        "name": "Popular 1990s Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 314,
+          "url": "https://mdblist.com/lists/snoak/top-1990s-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91302",
+        "name": "Popular 2000s Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 447,
+          "url": "https://mdblist.com/lists/snoak/top-2000s-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91303",
+        "name": "Popular 2010s Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 370,
+          "url": "https://mdblist.com/lists/snoak/top-2010s-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.91304",
+        "name": "Popular 2020s Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 180,
+          "url": "https://mdblist.com/lists/snoak/top-2020s-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.92337",
+        "name": "Popular 2025 Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/2025-popular-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.146004",
+        "name": "Popular 2026 Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 200,
+          "url": "https://mdblist.com/lists/snoak/popular-2026-movies",
+          "mediatype": "movie",
+          "author": "snoak"
+        },
+        "showInHome": false,
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.48300",
+        "name": "[Streaming] Shudder Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 958,
+          "url": "https://mdblist.com/lists/dsertpnoy/shudder-movies",
+          "mediatype": "movie",
+          "author": "dsertpnoy"
+        },
+        "showInHome": false,
+        "displayType": "movie",
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.48301",
+        "name": "[Streaming] Shudder Shows",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 65,
+          "url": "https://mdblist.com/lists/dsertpnoy/shudder-shows",
+          "mediatype": "show",
+          "author": "dsertpnoy"
+        },
+        "showInHome": false,
+        "displayType": "series",
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.70792",
+        "name": "[Streaming] Nat Geo TV",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 57,
+          "url": "https://mdblist.com/lists/jarvis-14523612/nat-geo-tv",
+          "mediatype": "show",
+          "author": "jarvis-14523612"
+        },
+        "showInHome": false,
+        "displayType": "series",
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.70793",
+        "name": "[Streaming] Nat Geo Movies",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 21,
+          "url": "https://mdblist.com/lists/jarvis-14523612/nat-geo-movies",
+          "mediatype": "movie",
+          "author": "jarvis-14523612"
+        },
+        "showInHome": false,
+        "displayType": "movie",
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.2563",
+        "name": "[Streaming] A&E",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 351,
+          "url": "https://mdblist.com/lists/shaunatkins11/a-e-tv",
+          "mediatype": "show",
+          "author": "shaunatkins11"
+        },
+        "showInHome": false,
+        "displayType": "series",
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "mdblist.96197",
+        "name": "[Studio] Blumhouse",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "mdblist",
+        "enabled": true,
+        "cacheTTL": 86400,
+        "metadata": {
+          "itemCount": 128,
+          "url": "https://mdblist.com/lists/notamongo5/blumhouse",
+          "mediatype": "movie",
+          "author": "notamongo5"
+        },
+        "showInHome": false,
+        "displayType": "movie",
+        "genreSelection": "standard",
+        "enableRatingPosters": true
+      },
+      {
+        "id": "trakt.recommendations.movies",
+        "type": "movie",
+        "name": "Trakt Recommendations",
+        "enabled": true,
+        "showInHome": false,
+        "source": "trakt"
+      },
+      {
+        "id": "trakt.recommendations.shows",
+        "type": "series",
+        "name": "Trakt Recommendations",
+        "enabled": true,
+        "showInHome": false,
+        "source": "trakt"
+      },
+      {
+        "id": "trakt.upnext",
+        "type": "series",
+        "name": "Trakt Up Next",
+        "enabled": true,
+        "showInHome": false,
+        "source": "trakt",
+        "cacheTTL": 300
+      },
+      {
+        "id": "trakt.unwatched",
+        "type": "series",
+        "name": "My Recently Aired",
+        "enabled": true,
+        "showInHome": false,
+        "source": "trakt",
+        "cacheTTL": 300
+      },
+      {
+        "id": "trakt.calendar",
+        "type": "series",
+        "name": "Airing Soon",
+        "enabled": true,
+        "showInHome": false,
+        "source": "trakt",
+        "cacheTTL": 300
+      },
+      {
+        "id": "trakt.watchlist",
+        "type": "all",
+        "name": "Trakt Watchlist",
+        "enabled": true,
+        "showInHome": false,
+        "source": "trakt"
+      },
+      {
+        "id": "mdblist.86214",
+        "type": "series",
+        "name": "Currently Airing",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 107,
+          "url": "https://mdblist.com/lists/moafew21/latest-anime",
+          "mediatype": "show",
+          "author": "moafew21"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.13575",
+        "type": "series",
+        "name": "Most Watched",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 897,
+          "url": "https://mdblist.com/lists/linvo/top-of-all-time-anime-series",
+          "mediatype": "show",
+          "author": "linvo"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.13576",
+        "type": "movie",
+        "name": "Most Watched",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 375,
+          "url": "https://mdblist.com/lists/linvo/top-of-all-time-anime-movies",
+          "mediatype": "movie",
+          "author": "linvo"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.13542",
+        "type": "series",
+        "name": "Popular",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1365,
+          "url": "https://mdblist.com/lists/linvo/anime-series-popular",
+          "mediatype": "show",
+          "author": "linvo"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.13541",
+        "type": "movie",
+        "name": "Popular",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1047,
+          "url": "https://mdblist.com/lists/linvo/anime-movies-popular",
+          "mediatype": "movie",
+          "author": "linvo"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.2472",
+        "type": "series",
+        "name": "Latest Release",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 330,
+          "url": "https://mdblist.com/lists/iamscallywag/latest-anime",
+          "mediatype": "show",
+          "author": "iamscallywag"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103378",
+        "type": "series",
+        "name": "A-1 Pictures",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 83,
+          "url": "https://mdblist.com/lists/jarvis-15468249/a-1-pictures-shows",
+          "mediatype": "show",
+          "author": "jarvis-15468249"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103384",
+        "type": "series",
+        "name": "Pierrot Animation",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 116,
+          "url": "https://mdblist.com/lists/chrismilton605-gmail-com/pierrot-animation-shows",
+          "mediatype": "show",
+          "author": "chrismilton605-gmail-com"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103385",
+        "type": "series",
+        "name": "Madhouse",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 154,
+          "url": "https://mdblist.com/lists/chrismilton605-gmail-com/madhouse-shows",
+          "mediatype": "show",
+          "author": "chrismilton605-gmail-com"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103386",
+        "type": "series",
+        "name": "MAPPA",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 45,
+          "url": "https://mdblist.com/lists/chrismilton605-gmail-com/mappa-shows",
+          "mediatype": "show",
+          "author": "chrismilton605-gmail-com"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103387",
+        "type": "series",
+        "name": "Production I.G",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 117,
+          "url": "https://mdblist.com/lists/chrismilton605-gmail-com/production-ig-shows",
+          "mediatype": "show",
+          "author": "chrismilton605-gmail-com"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103383",
+        "type": "series",
+        "name": "Kyoto Animation",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 26,
+          "url": "https://mdblist.com/lists/xpertplayer123/kyoto-animation-shows",
+          "mediatype": "show",
+          "author": "xpertplayer123"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103382",
+        "type": "series",
+        "name": "Ufotable",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 15,
+          "url": "https://mdblist.com/lists/xpertplayer123/ufotable-shows",
+          "mediatype": "show",
+          "author": "xpertplayer123"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103381",
+        "type": "series",
+        "name": "Toei Animation",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 255,
+          "url": "https://mdblist.com/lists/xpertplayer123/toei-animation-shows",
+          "mediatype": "show",
+          "author": "xpertplayer123"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.103388",
+        "type": "series",
+        "name": "Bones",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 56,
+          "url": "https://mdblist.com/lists/xpert192938/bones-shows",
+          "mediatype": "show",
+          "author": "xpert192938"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.82978",
+        "type": "series",
+        "name": "A Venir",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 8,
+          "url": "https://mdblist.com/lists/mkswifty/upcoming-anime-mkb",
+          "mediatype": "show",
+          "author": "mkswifty"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.6871",
+        "type": "series",
+        "name": "Action",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 2580,
+          "url": "https://mdblist.com/lists/denes97/anime-tv-list-7f3ee625-b297-4626-bfaa-db2ee2dbbc9f",
+          "mediatype": "show",
+          "author": "denes97"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.6870",
+        "type": "series",
+        "name": "Adventure",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 4666,
+          "url": "https://mdblist.com/lists/denes97/anime-tv-list",
+          "mediatype": "show",
+          "author": "denes97"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.8532",
+        "type": "series",
+        "name": "Drama",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 425,
+          "url": "https://mdblist.com/lists/andrewkennedy/top-rated-anime",
+          "mediatype": "show",
+          "author": "andrewkennedy"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.6928",
+        "type": "series",
+        "name": "Comedy",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 262,
+          "url": "https://mdblist.com/lists/breon64/popular-anime",
+          "mediatype": "show",
+          "author": "breon64"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.43303",
+        "type": "series",
+        "name": "Horror",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 5441,
+          "url": "https://mdblist.com/lists/latestanimereleaselist/latest-anime-releases",
+          "mediatype": "show",
+          "author": "latestanimereleaselist"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.95975",
+        "type": "series",
+        "name": "Isekai",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 305,
+          "url": "https://mdblist.com/lists/sylgretor/list-of-all-anime-series-tagged-isekai",
+          "mediatype": "show",
+          "author": "sylgretor"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.13117",
+        "type": "series",
+        "name": "Ecchi",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 140,
+          "url": "https://mdblist.com/lists/saab51/ecchi-anime-a-voir",
+          "mediatype": "show",
+          "author": "saab51"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.158519",
+        "type": "series",
+        "name": "Fall",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1,
+          "url": "https://mdblist.com/lists/axee4/anime-fall",
+          "mediatype": "show",
+          "author": "axee4"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.139868",
+        "type": "series",
+        "name": "Isekai",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 199,
+          "url": "https://mdblist.com/lists/axee4/anime-isekai",
+          "mediatype": "show",
+          "author": "axee4"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.158516",
+        "type": "series",
+        "name": "Seinen",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 4695,
+          "url": "https://mdblist.com/lists/axee4/anime-seinen",
+          "mediatype": "show",
+          "author": "axee4"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.158514",
+        "type": "series",
+        "name": "Shounen",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 4987,
+          "url": "https://mdblist.com/lists/axee4/anime-hounen",
+          "mediatype": "show",
+          "author": "axee4"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.158518",
+        "type": "series",
+        "name": "Summer",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 5,
+          "url": "https://mdblist.com/lists/axee4/anime-summer",
+          "mediatype": "show",
+          "author": "axee4"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.139688",
+        "type": "series",
+        "name": "Spring",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 20,
+          "url": "https://mdblist.com/lists/axee4/anime-spring-0i3k8rc5cx",
+          "mediatype": "show",
+          "author": "axee4"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.158702",
+        "type": "series",
+        "name": "Upcoming",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 56,
+          "url": "https://mdblist.com/lists/axee4/anime-upcoming",
+          "mediatype": "show",
+          "author": "axee4"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.158520",
+        "type": "series",
+        "name": "Winter",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 0,
+          "url": "https://mdblist.com/lists/axee4/anime-winter",
+          "mediatype": "show",
+          "author": "axee4"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.148240",
+        "type": "all",
+        "name": "Yuri",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 152,
+          "url": "https://mdblist.com/lists/yuyach/yuri",
+          "author": "yuyach"
+        }
+      },
+      {
+        "id": "mdblist.10296",
+        "type": "series",
+        "name": "Mecha",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 349,
+          "url": "https://mdblist.com/lists/mwillacey71/mecha-anime-6d0073cd-e875-499e-bbf1-3196005cc323",
+          "mediatype": "show",
+          "author": "mwillacey71"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.98352",
+        "type": "movie",
+        "name": "Mecha",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 320,
+          "url": "https://mdblist.com/lists/mwillacey71/mecha-anime-6d0073cd-e875-499e-bbf1-3196005cc323",
+          "mediatype": "movie",
+          "author": "mwillacey71"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.79491",
+        "type": "series",
+        "name": "Shoujo",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "released",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 88,
+          "url": "https://mdblist.com/lists/v4v4i/slice-of-life-mostly-shojo",
+          "mediatype": "show",
+          "author": "v4v4i"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.29912",
+        "type": "series",
+        "name": "Crunchy",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "anime",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1759,
+          "url": "https://mdblist.com/lists/jukebox8786/crunchyroll-anime",
+          "mediatype": "show",
+          "author": "jukebox8786"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.29914",
+        "type": "series",
+        "name": "Anime Digital Network",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 392,
+          "url": "https://mdblist.com/lists/jukebox8786/anime-digital-network-anime",
+          "mediatype": "show",
+          "author": "jukebox8786"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "streaming.cru",
+        "name": "Crunchyroll",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": true,
+        "showInHome": false,
+        "sort": "popularity",
+        "sortDirection": "desc",
+        "displayType": "movie"
+      },
+      {
+        "id": "streaming.cru",
+        "name": "Crunchyroll",
+        "type": "series",
+        "source": "streaming",
+        "enabled": true,
+        "showInHome": false,
+        "sort": "popularity",
+        "sortDirection": "desc",
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.73326",
+        "type": "series",
+        "name": "Donghua",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 626,
+          "url": "https://mdblist.com/lists/alindoggmail/donghua-alin",
+          "mediatype": "show",
+          "author": "alindoggmail"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "mdblist.73330",
+        "type": "movie",
+        "name": "Donghua",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 113,
+          "url": "https://mdblist.com/lists/alindoggmail/donghua-movies",
+          "mediatype": "movie",
+          "author": "alindoggmail"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.25240",
+        "type": "series",
+        "name": "Anime 2020s",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "imdbpopular",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 972,
+          "url": "https://mdblist.com/lists/pheerlessliter/anime-2020s",
+          "mediatype": "show",
+          "author": "pheerlessliter"
+        }
+      },
+      {
+        "id": "mdblist.25241",
+        "type": "series",
+        "name": "Anime 2010s",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "imdbpopular",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1547,
+          "url": "https://mdblist.com/lists/pheerlessliter/anime-2010s",
+          "mediatype": "show",
+          "author": "pheerlessliter"
+        }
+      },
+      {
+        "id": "mdblist.25242",
+        "type": "series",
+        "name": "Anime 2000s",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "imdbpopular",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 1081,
+          "url": "https://mdblist.com/lists/pheerlessliter/anime-2000s",
+          "mediatype": "show",
+          "author": "pheerlessliter"
+        }
+      },
+      {
+        "id": "mdblist.25243",
+        "type": "series",
+        "name": "Anime 1990s",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "imdbpopular",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 637,
+          "url": "https://mdblist.com/lists/pheerlessliter/anime-1990s",
+          "mediatype": "show",
+          "author": "pheerlessliter"
+        }
+      },
+      {
+        "id": "mdblist.25244",
+        "type": "series",
+        "name": "Anime 1980s",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "imdbpopular",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 348,
+          "url": "https://mdblist.com/lists/pheerlessliter/anime-1980s",
+          "mediatype": "show",
+          "author": "pheerlessliter"
+        }
+      },
+      {
+        "id": "mdblist.25245",
+        "type": "series",
+        "name": "Anime 1970s",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "imdbpopular",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 181,
+          "url": "https://mdblist.com/lists/pheerlessliter/anime-1970s",
+          "mediatype": "show",
+          "author": "pheerlessliter"
+        }
+      },
+      {
+        "id": "mdblist.25246",
+        "type": "series",
+        "name": "Anime 1960s",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "imdbpopular",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 63,
+          "url": "https://mdblist.com/lists/pheerlessliter/anime-1960s",
+          "mediatype": "show",
+          "author": "pheerlessliter"
+        }
+      },
+      {
+        "id": "mdblist.24814",
+        "type": "series",
+        "name": "Dubbed Only",
+        "enabled": true,
+        "showInHome": false,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 234,
+          "url": "https://mdblist.com/lists/sysops/anime-dubbed-only",
+          "mediatype": "show",
+          "author": "sysops"
+        },
+        "displayType": "series"
+      }
+    ],
+    "search": {
+      "enabled": true,
+      "ai_enabled": false,
+      "ai_provider": "gemini",
+      "ai_model": "gemini-2.5-flash-lite",
+      "providers": {
+        "movie": "tmdb.search",
+        "series": "tvdb.search",
+        "anime_movie": "mal.search.movie",
+        "anime_series": "mal.search.series",
+        "people_search_movie": "tmdb.people.search",
+        "people_search_series": "tmdb.people.search"
+      },
+      "engineEnabled": {
+        "tmdb.search": true,
+        "tvdb.search": true,
+        "tvdb.collections.search": false,
+        "tvmaze.search": true,
+        "trakt.search": true,
+        "mdblist.search": true,
+        "people_search_movie": false,
+        "people_search_series": false,
+        "mal.search.movie": true,
+        "mal.search.series": true
+      },
+      "searchNames": {},
+      "searchOrder": [
+        "movie",
+        "series",
+        "tvdb.collections.search",
+        "gemini.search",
+        "anime_series",
+        "anime_movie",
+        "people_search_movie",
+        "people_search_series"
+      ]
+    },
+    "streaming": [],
+    "customPosterUrlPattern": "",
+    "customBackgroundUrlPattern": "",
+    "customLogoUrlPattern": "",
+    "lastModified": 1777564614761,
+    "configVersion": 1777564614762,
+    "configHash": "8aff7b95cdcb30c9"
+  },
+  "metadata": {
+    "apiKeysExcluded": true,
+    "totalCatalogs": 123,
+    "enabledCatalogs": 123
+  }
+}
